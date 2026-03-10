@@ -1,0 +1,21 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Fichiers de test générés
+data/test_output/
+
+# IDE JetBrains
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
